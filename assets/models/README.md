@@ -1,15 +1,9 @@
-# Dragon King Adventure — Character Blockout
+# Dragon King Adventure — Character Models
 
-Two static, low-poly OBJ character models for the first visual pass:
+The current animated character assets are the smooth-shaded glTF models:
 
-- `adventurer.obj` — explorer with pack, cloak, sword, and simple armor.
-- `dragon-king.obj` — crowned dragon ruler with angular wings, plated chest, claws, and a long tail.
-- `characters.mtl` — shared material colors used by both models.
+- `adventurer-animated.gltf` — more human proportions, facial features, articulated parts, and 10 animation clips.
+- `dragon-king-animated.gltf` — enlarged wings, facial details, articulated parts, and 10 animation clips.
+- `ANIMATIONS.md` — complete list of the 20 clips.
 
-## Import
-
-Import the OBJ file into Blender, Godot, Unity, Unreal, or another 3D editor. Keep `characters.mtl` next to the OBJ files so the material colors resolve. Y is up and the character origin is at ground center. These are static blockout meshes with no skeleton or animation rig yet.
-
-## Next modeling pass
-
-Choose a game engine and art direction, then add clean topology, UVs, proper PBR textures, rigs, and animation-ready proportions.
+The earlier `.obj` files are kept as the first blockout pass. Import the glTF 2.0 files into Blender, Godot, Unity, Unreal, or another compatible tool. The assets are still game-development blockouts: they have smooth normals and animation clips, but no painted texture maps, vertex-weight skinning, or motion capture.
