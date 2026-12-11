@@ -1,9 +1,10 @@
 # Dragon King Adventure — Character Models
 
-The current animated character assets are the smooth-shaded glTF models:
+The current animated character assets are smooth-shaded glTF models:
 
-- `adventurer-animated.gltf` — more human proportions, facial features, articulated parts, and 10 animation clips.
-- `dragon-king-animated.gltf` — enlarged wings, facial details, articulated parts, and 10 animation clips.
-- `ANIMATIONS.md` — complete list of the 20 clips.
+- `adventurer-animated.gltf` — a forest scout with a human face, hands, layered travel gear, and 10 animation clips.
+- `dragon-king-animated.gltf` — a long-bodied dragon with broad wings, plated scales, and a 10× character scale factor relative to the Adventurer.
+- `monsters-animated.gltf` — a Goblin Scout, Troll Bruiser, and Skeleton Archer, each with distinct gear, weapons, and three animation clips.
+- `ANIMATIONS.md` — the complete list of all 29 named clips.
 
-The earlier `.obj` files are kept as the first blockout pass. Import the glTF 2.0 files into Blender, Godot, Unity, Unreal, or another compatible tool. The assets are still game-development blockouts: they have smooth normals and animation clips, but no painted texture maps, vertex-weight skinning, or motion capture.
+Import the glTF 2.0 files into Blender, Godot, Unity, Unreal, or another compatible tool. These are detailed game-ready blockouts with smooth normals and articulated parts. They still need production texture maps, weighted skinning, and animation polish.
