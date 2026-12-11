@@ -1,6 +1,6 @@
 # Character animation clips
 
-Two smoother, face-equipped game character blockouts with bone-hierarchy animation clips. Each glTF file contains 10 named clips (20 total).
+Five character models with bone-hierarchy animation clips: the Adventurer, Dragon King, Goblin Scout, Troll Bruiser, and Skeleton Archer (29 clips total).
 
 ## Adventurer
 - 01. Idle
@@ -29,3 +29,12 @@ Two smoother, face-equipped game character blockouts with bone-hierarchy animati
 ## Import notes
 
 Open the `.gltf` files in Blender, Godot, Unity, Unreal, or another glTF 2.0 compatible tool. The meshes use smooth normals and separate articulated parts on a bone-style node hierarchy. Clips are intended for preview and blockout gameplay; they do not include motion-captured deformation, facial blend shapes, or effects such as fire particles. The base palette follows the Forest Scout and Ash Regent previews.
+
+
+## Monster enemies
+
+The three enemies are grouped in `monsters-animated.gltf`. Each has three named clips:
+
+- Goblin Scout: Idle, Sneak Walk, Spear Thrust
+- Troll Bruiser: Idle, Heavy Walk, Club Smash
+- Skeleton Archer: Idle, Rattle Walk, Bow Shot
